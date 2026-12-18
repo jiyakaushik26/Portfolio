@@ -229,7 +229,7 @@ export default function World({ c, onReady }) {
 
       {/* top bar */}
       <header className="hud-top">
-        <button className="wordmark" onClick={home} aria-label="Back to the start">jiyakaushik<span>.</span>dev</button>
+        <button className="wordmark" onClick={home} aria-label="Back to the start">jiyakaushik<span>.</span>in</button>
         <div className="row" style={{ gap: 8 }}>
           {c.links.resume && <a className="cbtn sm hide-sm" href={c.links.resume} target="_blank" rel="noopener noreferrer"><FileText size={15} /> Resume</a>}
           <button className="cbtn sm" onClick={() => openPage('contact')}>Contact</button>
