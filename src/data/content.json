@@ -1,0 +1,1014 @@
+{
+  "profile": {
+    "name": "Jiya Kaushik",
+    "firstName": "Jiya",
+    "lastName": "Kaushik",
+    "headline": "Engineering ideas into intelligent experiences.",
+    "intro": "I'm Jiya — a Computer Science student, developer, competitive programmer, and aspiring AI engineer building at the intersection of software, AI, and product innovation.",
+    "brandStatement": "I learn by *building*, think through problems, experiment with technology, and turn ideas into *products*.",
+    "roles": [
+      "Software Engineer",
+      "AI Builder",
+      "Competitive Programmer",
+      "Building SecuraPay"
+    ],
+    "education": {
+      "degree": "B.Tech in Computer Science and Engineering",
+      "college": "Mirai School of Technology",
+      "location": "Delhi-NCR",
+      "graduationYear": "2029",
+      "currentSemester": "3rd semester",
+      "started": "Aug 2025"
+    },
+    "about": [
+      "I'm a Computer Science student at Mirai School of Technology who enjoys hard problems and useful products. Most of what I know, I learned by building it — from Android apps that run AI on-device to RAG systems that answer questions from your own documents.",
+      "Right now I'm building SecuraPay, a fintech project about making UPI payments safer, while interning as a Data Analyst at Bluestock Fintech, competing in programming contests, and contributing to open source."
+    ],
+    "interests": [
+      "Software Engineering",
+      "Artificial Intelligence & ML",
+      "Full-stack Development",
+      "Data Science",
+      "Generative AI",
+      "Competitive Programming",
+      "Fintech & Product",
+      "Open Source"
+    ],
+    "availability": "Open to internships, hackathon teams and open-source collaborations.",
+    "photo": "jiya.webp"
+  },
+  "links": {
+    "github": "https://github.com/jiyakaushik26",
+    "linkedin": "https://www.linkedin.com/in/jiya-kaushik-a0a64836b/",
+    "email": "pk1057591@gmail.com",
+    "resume": "https://drive.google.com/file/d/1XT-fRdkJdvq98oCEtDcb8j0_ctXdfoOE/view?usp=sharing"
+  },
+  "skills": [
+    {
+      "id": "languages",
+      "title": "Programming Languages",
+      "blurb": "Problem solving and systems",
+      "items": [
+        "C++",
+        "Python",
+        "JavaScript"
+      ]
+    },
+    {
+      "id": "frontend",
+      "title": "Frontend",
+      "blurb": "Interfaces people use",
+      "items": [
+        "HTML",
+        "CSS",
+        "JavaScript",
+        "React.js",
+        "React Router"
+      ]
+    },
+    {
+      "id": "backend",
+      "title": "Backend",
+      "blurb": "APIs and data",
+      "items": [
+        "Node.js",
+        "Express.js",
+        "REST APIs",
+        "MongoDB",
+        "Mongoose"
+      ]
+    },
+    {
+      "id": "data",
+      "title": "Data Science",
+      "blurb": "Making sense of numbers",
+      "items": [
+        "NumPy",
+        "Pandas",
+        "Matplotlib",
+        "Data Analysis",
+        "Data Visualization"
+      ]
+    },
+    {
+      "id": "ai",
+      "title": "AI & Generative AI",
+      "blurb": "Grounded, retrieval-based AI",
+      "items": [
+        "LangChain",
+        "Retrieval-Augmented Generation",
+        "ChromaDB",
+        "Embeddings",
+        "PDF processing",
+        "Google Generative AI"
+      ]
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "blurb": "Daily workflow",
+      "items": [
+        "Git",
+        "GitHub",
+        "Postman",
+        "VS Code",
+        "Jupyter Notebook",
+        "n8n"
+      ]
+    }
+  ],
+  "securapay": {
+    "name": "SecuraPay",
+    "badge": "Featured startup project",
+    "category": "Fintech · Payment safety · Startup",
+    "tagline": "An AI payment-safety app for UPI: it checks every payment before it happens, explains the risk in English or Hindi, and holds or blocks it by rules you set while calm.",
+    "statusLabel": "Working sandbox app · v2.0",
+    "statusNote": "SecuraPay 2.0 is a working full-stack app with simulated money. It has no connection to any bank, UPI, NPCI or fraud database, and no real users yet.",
+    "problem": "UPI payments settle instantly and can't be reversed, so a scam succeeds the moment the victim taps Pay. Scammers exploit that moment with fake QR codes (“scan to receive cashback”), UPI IDs that imitate brands, phishing links and urgent messages. Banking apps secure the rails, but nothing helps the user judge the payee, the message or their own unusual behaviour before paying.",
+    "vision": "A payment experience that slows down only when it should: invisible for everyday payments to people you trust, and protective when something looks wrong. Built first for new digital-payment users, older users and people more comfortable in Hindi.",
+    "solution": "One shared AI Financial Safety Engine checks every payment intent: it extracts QR payloads, UPI IDs and links, scores transparent risk signals from 0 to 100, applies the user's own lock rules, and explains the verdict in English or Hindi. Gemini helps where language understanding is needed, but never decides alone whether money moves.",
+    "features": [
+      {
+        "id": "shield",
+        "title": "AI Fraud Shield",
+        "description": "Checks QR codes (live camera, upload or demo), UPI IDs, links and messages. Flags “scan to receive” bait, brand look-alikes like amaz0n, phishing links and 9 Indian scam-message types.",
+        "status": "implemented"
+      },
+      {
+        "id": "reverse-lock",
+        "title": "Reverse Payment Lock",
+        "description": "UPI can't be undone, so the lock works before the money moves: per-payment, daily and new-payee limits, night lock and cooling-off holds. Loosening any rule needs your PIN.",
+        "status": "implemented"
+      },
+      {
+        "id": "disappearing",
+        "title": "PrivacyPay disposable IDs",
+        "description": "Create throwaway payment aliases like sp-7412aa@securapay with a payment cap, amount limit and expiry, so your permanent UPI ID stays private. Disable instantly.",
+        "status": "implemented"
+      },
+      {
+        "id": "voice",
+        "title": "VoicePay assistant",
+        "description": "Speak or type in English, Hindi or Hinglish — even several requests in one sentence. Nothing changes without an on-screen PIN, and voice payments pass the same Safety Engine.",
+        "status": "implemented"
+      },
+      {
+        "id": "insights",
+        "title": "Smart Finance Insights",
+        "description": "Auto-categorised spending, 6-month trends, unusual-spending alerts and AI saving tips grounded only in your computed figures.",
+        "status": "implemented"
+      },
+      {
+        "id": "risk-engine",
+        "title": "Trained phishing classifier",
+        "description": "Replace hand-weighted URL features with a classifier trained on the public PhiUSIIL dataset, and report precision and recall.",
+        "status": "development"
+      },
+      {
+        "id": "family",
+        "title": "Trusted-contact approval",
+        "description": "Let a family member approve unusually large payments, plus a monthly safety report.",
+        "status": "concept"
+      }
+    ],
+    "statusLegend": {
+      "implemented": "Implemented",
+      "prototype": "In prototype (simulated)",
+      "development": "Under development",
+      "concept": "Future concept"
+    },
+    "prototypes": [
+      {
+        "title": "SecuraPay 2.0",
+        "stack": "React · Express · MongoDB · Gemini",
+        "detail": "Working full-stack sandbox app with five modules sharing one Safety Engine."
+      },
+      {
+        "title": "v1 Android prototype",
+        "stack": "Kotlin · Jetpack Compose",
+        "detail": "Mock-data prototype of the Fraud Shield, QR checks, voice confirmation and explanations."
+      },
+      {
+        "title": "v1 web prototype",
+        "stack": "React · Vite · Vercel",
+        "detail": "Clickable flow: QR scan, trust check, voice confirmation, 10-second undo."
+      }
+    ],
+    "architecture": [
+      {
+        "layer": "Client",
+        "detail": "React 18 + Vite + Tailwind on Vercel: Dashboard, Fraud Shield, Payment Lock, PrivacyPay, VoicePay, Insights"
+      },
+      {
+        "layer": "API",
+        "detail": "Express 5 on Render: JWT auth, Zod validation on every input, rate limits, Helmet"
+      },
+      {
+        "layer": "Safety Engine",
+        "detail": "Extract → signals → score 0–100 → your lock rules → explain (Gemini or template)"
+      },
+      {
+        "layer": "Ledger",
+        "detail": "Sandbox ledger in integer paise with atomic updates: a payment runs only if the engine allows it"
+      },
+      {
+        "layer": "Data & AI",
+        "detail": "MongoDB Atlas (in-memory adapter for tests), Gemini API, Safe Browsing and RDAP domain age"
+      }
+    ],
+    "architectureNote": "SecuraPay 2.0 as built: one modular Express app with the Safety Engine as an internal module.",
+    "stack": [
+      "React",
+      "Vite",
+      "Tailwind CSS",
+      "Recharts",
+      "jsQR",
+      "Express",
+      "MongoDB",
+      "Zod",
+      "JWT",
+      "Gemini API",
+      "Vercel",
+      "Render"
+    ],
+    "role": "I'm building SecuraPay end to end: product research, feature design, the Safety Engine and risk-scoring rules, the React client, the Express API and the tests. Earlier versions were an Android (Jetpack Compose) prototype and a clickable web prototype.",
+    "roadmap": [
+      {
+        "label": "Concept & feature design",
+        "state": "done"
+      },
+      {
+        "label": "v1: Android (Compose) + web prototypes",
+        "state": "done"
+      },
+      {
+        "label": "v2.0: full-stack sandbox app with AI Safety Engine",
+        "state": "done"
+      },
+      {
+        "label": "Trained phishing-URL classifier (PhiUSIIL)",
+        "state": "next"
+      },
+      {
+        "label": "Trusted-contact approval, bank/B2B Safety API",
+        "state": "later"
+      }
+    ],
+    "repo": "https://github.com/jiyakaushik26/SecuraPay-2.0",
+    "demo": "",
+    "screens": [
+      {
+        "file": "sp2-dashboard.webp",
+        "caption": "Dashboard: protection level, sandbox balance and alerts"
+      },
+      {
+        "file": "sp2-blocked.webp",
+        "caption": "A scam QR scored 100/100 and blocked, with every reason listed"
+      },
+      {
+        "file": "sp2-hold.webp",
+        "caption": "Cooling-off hold on a risky payment"
+      },
+      {
+        "file": "sp2-shield.webp",
+        "caption": "Fraud Shield checking a suspicious message"
+      },
+      {
+        "file": "sp2-privacy.webp",
+        "caption": "PrivacyPay: a used-up disposable ID rejecting a payment"
+      },
+      {
+        "file": "sp2-voice.webp",
+        "caption": "VoicePay: “Pay Rahul 500”, checked and waiting for PIN"
+      },
+      {
+        "file": "sp2-insights.webp",
+        "caption": "Spending insights and unusual-spending alerts"
+      },
+      {
+        "file": "sp2-hindi.webp",
+        "caption": "Explanations in Hindi"
+      }
+    ],
+    "screensNote": "Screenshots from SecuraPay 2.0. Every account, balance and payment is simulated sandbox data.",
+    "flow": {
+      "note": "Simulated walkthrough of the Safety Engine's decision steps, using the bands from SecuraPay 2.0.",
+      "steps": [
+        "Extract QR, UPI ID & links",
+        "Score risk signals (0–100)",
+        "Apply your lock rules",
+        "Explain in English / Hindi"
+      ],
+      "scenarios": [
+        {
+          "id": "trusted",
+          "label": "Pay Maa ₹2,000",
+          "payee": "Maa",
+          "upi": "meena.sharma@okaxis",
+          "amount": "₹2,000",
+          "checks": [
+            "pass",
+            "pass",
+            "pass",
+            "pass"
+          ],
+          "outcome": "sent",
+          "message": "Score 8 · Low. Paid 3+ times before, so a PIN is enough. Sent."
+        },
+        {
+          "id": "new",
+          "label": "New payee ₹8,500",
+          "payee": "Suresh Store",
+          "upi": "suresh.gen@ybl",
+          "amount": "₹8,500",
+          "checks": [
+            "pass",
+            "warn",
+            "hold",
+            "pass"
+          ],
+          "outcome": "held",
+          "message": "Score 38 · Caution, and above your new-payee limit. Cooling-off hold — cancel any time."
+        },
+        {
+          "id": "scam",
+          "label": "“Scan to receive” QR ₹2,000",
+          "payee": "Paytm Rewards",
+          "upi": "paytm.cashback.offer@ybl",
+          "amount": "₹2,000",
+          "checks": [
+            "warn",
+            "fail",
+            "fail",
+            "pass"
+          ],
+          "outcome": "blocked",
+          "message": "Score 100 · Critical: receive-money bait + brand imitation + scam words. Blocked before any money moved."
+        }
+      ]
+    },
+    "repoNote": "SecuraPay 2.0 (React + Express + MongoDB + Gemini)",
+    "demoNote": "Add the SecuraPay 2.0 live URL here once deployed.",
+    "extraLinks": [
+      {
+        "label": "v1 Android prototype",
+        "url": "https://github.com/jiyakaushik26/SecuraPay"
+      },
+      {
+        "label": "v1 web prototype",
+        "url": "https://securapay.vercel.app/"
+      }
+    ],
+    "scoring": [
+      {
+        "band": "Low",
+        "range": "0–29",
+        "action": "Confirm with PIN"
+      },
+      {
+        "band": "Caution",
+        "range": "30–59",
+        "action": "PIN + read the warning"
+      },
+      {
+        "band": "High",
+        "range": "60–84",
+        "action": "Cooling-off hold, then PIN"
+      },
+      {
+        "band": "Critical",
+        "range": "85–100",
+        "action": "Blocked"
+      }
+    ],
+    "testing": "12 end-to-end API tests (auth, scam vs merchant QR, phishing vs official link, the full payment lifecycle, alias limits, and the assistant in English, Hinglish and Hindi), plus UI checks in headless Chrome at desktop and mobile sizes."
+  },
+  "projects": [
+    {
+      "id": "sih",
+      "name": "SCREENX",
+      "fullName": "SCREENX — Spacecraft Component Screening & Prognostics Workstation",
+      "category": "Smart India Hackathon 2026 · Team project",
+      "visual": "sih",
+      "accent": "#5fd4ff",
+      "achievement": "",
+      "event": "Smart India Hackathon 2026",
+      "ideaId": "26170",
+      "psTitle": "AI-Driven Anomaly Detection in Component Burn-In & Screening",
+      "team": "Off by One",
+      "teamNote": "Built collaboratively by Team Off by One.",
+      "summary": "An AI-driven QA workstation that screens space-grade power MOSFETs during 168-hour burn-in and forecasts end-of-test values from the first 24 hours.",
+      "problem": "Static end-of-line test limits pass parts that are clearly degrading. A part whose drain leakage drifts from 10 µA to 45 µA still clears a 50 µA limit — and latent defects can surface in orbit.",
+      "solution": "Two modules over multi-checkpoint burn-in telemetry. Module A runs seven detectors and fuses their evidence into PASS / ALERT / HOLD / FAIL states. Module B uses 0 h and 24 h readings to forecast the 168 h value with a locked Ridge model, 90% conformal intervals and SHAP attributions.",
+      "modules": [
+        {
+          "title": "Module A — Dynamic screening",
+          "items": [
+            "Spec-limit hard gate",
+            "Leave-one-out peer outlier (median / MAD)",
+            "Theil-Sen drift kinetics",
+            "Abrupt step-jump detector",
+            "Chamber / equipment excursion discriminator",
+            "Data-sufficiency policy",
+            "Joint Mahalanobis backstop across 4 parameters"
+          ]
+        },
+        {
+          "title": "Module B — Prognostics",
+          "items": [
+            "Physics-aware transforms (ln / linear / asinh)",
+            "Locked, hash-verified Ridge regression",
+            "168 h forecast with 90% conformal interval",
+            "Exact linear SHAP attributions",
+            "Safety-slope early-rejection check"
+          ]
+        }
+      ],
+      "architecture": [
+        "Burn-in CSV",
+        "Validation",
+        "As-of filter",
+        "Module A · 7 detectors",
+        "Evidence fusion",
+        "Module B · forecast",
+        "SHA-256 audit trail",
+        "QA sign-off"
+      ],
+      "results": {
+        "label": "Benchmark on synthetic data",
+        "items": [
+          {
+            "value": "88%",
+            "label": "union recall",
+            "sub": "22 of 25 defective parts (398-part synthetic set)"
+          },
+          {
+            "value": ">80%",
+            "label": "lower forecast error",
+            "sub": "vs. linear baseline, 500 unseen synthetic parts"
+          },
+          {
+            "value": "84–90%",
+            "label": "interval coverage",
+            "sub": "target 90%, unseen synthetic lots"
+          },
+          {
+            "value": "439",
+            "label": "automated tests passing",
+            "sub": "full verification suite"
+          }
+        ],
+        "external": "External check on real public data: 4.52× enrichment lift on UCI SECOM (1,567 wafers) — a public semiconductor fab dataset, not ISRO hardware.",
+        "disclaimer": "Results come from synthetic benchmarks. The system has not been validated on physical hardware or deployed in a real screening line."
+      },
+      "stack": [
+        "Python",
+        "NumPy",
+        "pandas",
+        "scikit-learn",
+        "PyYAML",
+        "Vanilla JS workstation UI",
+        "REST API",
+        "Docker",
+        "Render",
+        "pytest"
+      ],
+      "screens": [
+        {
+          "file": "sx-screen.webp",
+          "caption": "Screening: 20-socket burn-in tray and detector summary"
+        },
+        {
+          "file": "sx-prog.webp",
+          "caption": "Prediction: 168 h forecast with intervals and safety slope"
+        }
+      ],
+      "contribution": "",
+      "status": "Hackathon prototype",
+      "repo": "https://github.com/siyab8160-max/SCREENX",
+      "demo": "https://screenx-stmu.onrender.com/",
+      "extraLinks": [
+        {
+          "label": "Demo video",
+          "url": "https://youtu.be/cEKgM_9rbWA"
+        },
+        {
+          "label": "Evaluation notebook",
+          "url": "https://colab.research.google.com/drive/1hg_cDXeVBwwVIg1Ls-MKfIhFKuMUfBgC?usp=sharing"
+        }
+      ]
+    },
+    {
+      "id": "hapticguide",
+      "name": "HapticGuide",
+      "category": "Accessibility · Edge AI · Hackathon",
+      "visual": "haptic",
+      "accent": "#3ee6b5",
+      "achievement": "Top 8 of 60 teams — Qualcomm Snapdragon Multiverse Hackathon",
+      "summary": "An AI-powered wearable navigation assistant for visually impaired people: the phone sees obstacles, and vibration motors tell you where they are.",
+      "problem": "White canes only detect what they touch. They miss elevated obstacles, have a short range and can't tell what an object is.",
+      "solution": "On-device YOLOv8 detection on an Android phone picks the most important obstacle and sends a direction over Bluetooth LE to an Arduino wearable, which vibrates its left, centre or right motor. Voice alerts add context.",
+      "highlights": [
+        "Real-time obstacle detection with YOLOv8 running on-device (TensorFlow Lite)",
+        "Obstacle prioritisation by object type, distance, position and confidence",
+        "Bluetooth LE link to an Arduino UNO R4 WiFi with three vibration motors",
+        "Text-to-speech voice alerts and a live monitoring dashboard",
+        "Optional AI PC scene understanding (Flask + Moondream2)"
+      ],
+      "stack": [
+        "Kotlin",
+        "CameraX",
+        "TensorFlow Lite",
+        "YOLOv8",
+        "Bluetooth LE",
+        "Arduino",
+        "Flask"
+      ],
+      "contribution": "",
+      "status": "Hackathon build",
+      "repo": "https://github.com/jiyakaushik26/HapticGuide",
+      "demo": ""
+    },
+    {
+      "id": "material-oracle",
+      "name": "Material Oracle",
+      "category": "Agentic AI · Scientific Decision Support",
+      "visual": "oracle",
+      "accent": "#f2b84b",
+      "achievement": "",
+      "summary": "An agentic AI research system that turns engineering requirements into candidate materials — then tries to prove itself wrong.",
+      "problem": "Choosing a material for an extreme environment is a multi-step research problem, and a single LLM answer can mix measured values, estimates and unsupported claims.",
+      "solution": "A LangGraph research loop — requirements, discovery, physics, evidence and a skeptic agent — that can reject candidates and refine the search. Every property is labelled by evidence type (database, literature, computed, estimated or unknown).",
+      "highlights": [
+        "Multi-agent loop: Discovery → Physics → Evidence → Skeptic → Refinement",
+        "Scientific trust layer that never presents estimates as verified facts",
+        "Failure genealogy and counterfactual comparison of alternatives",
+        "DEMO mode (offline fixtures) and REAL mode (live Materials Project data)"
+      ],
+      "architecture": [
+        "Requirements",
+        "Discovery",
+        "Physics",
+        "Evidence",
+        "Skeptic",
+        "Consensus"
+      ],
+      "stack": [
+        "Python",
+        "FastAPI",
+        "LangGraph",
+        "Pydantic",
+        "React",
+        "Vite",
+        "Materials Project API",
+        "Pytest"
+      ],
+      "contribution": "",
+      "status": "Completed",
+      "repo": "https://github.com/jiyakaushik26/Material-Oracle",
+      "demo": "",
+      "image": "mo-dashboard.webp"
+    },
+    {
+      "id": "rag-tutor",
+      "name": "RAG Tutor Chatbot",
+      "category": "Generative AI · Retrieval-Augmented Generation",
+      "visual": "rag",
+      "accent": "#9b8cff",
+      "achievement": "",
+      "summary": "A document-grounded AI tutor: upload your study PDFs, ask questions, and get answers with their sources — or an honest 'not in your material'.",
+      "problem": "General chatbots answer confidently from outside your syllabus. Students need answers grounded in the material they actually have to study.",
+      "solution": "Documents are loaded, cleaned and split into overlapping chunks, embedded with Google's embedding model and stored in ChromaDB. Each question retrieves the top matching chunks, and Gemini answers only from them, with source labels.",
+      "pipeline": [
+        {
+          "id": "pdf",
+          "label": "PDF",
+          "detail": "Upload PDF or TXT study material; filenames and page numbers are kept as metadata."
+        },
+        {
+          "id": "extract",
+          "label": "Extraction",
+          "detail": "Text is read page by page and cleaned of control characters and extra whitespace."
+        },
+        {
+          "id": "chunk",
+          "label": "Chunking",
+          "detail": "Text is split into 500-character chunks with 100 characters of overlap."
+        },
+        {
+          "id": "embed",
+          "label": "Embeddings",
+          "detail": "Each chunk becomes a vector using Google's embedding model."
+        },
+        {
+          "id": "vector",
+          "label": "Vector DB",
+          "detail": "Vectors persist in ChromaDB; duplicate chunks are skipped."
+        },
+        {
+          "id": "retrieve",
+          "label": "Retrieval",
+          "detail": "A question is embedded and the 3 most similar chunks are retrieved."
+        },
+        {
+          "id": "llm",
+          "label": "LLM Response",
+          "detail": "Gemini answers only from the retrieved chunks and shows the sources."
+        }
+      ],
+      "stack": [
+        "Python",
+        "LangChain",
+        "ChromaDB",
+        "Google Gemini",
+        "Streamlit",
+        "PyPDF",
+        "React",
+        "Express"
+      ],
+      "contribution": "",
+      "status": "Completed",
+      "repo": "https://github.com/jiyakaushik26/ai-tutor-rag",
+      "extraLinks": [
+        {
+          "label": "Web version (React + Express)",
+          "url": "https://github.com/jiyakaushik26/website-ai-tutor"
+        }
+      ],
+      "demo": ""
+    },
+    {
+      "id": "gympulse",
+      "name": "GymPulse (FitZone)",
+      "category": "Full-stack · MVC Web App",
+      "visual": "gym",
+      "accent": "#ff7a59",
+      "achievement": "",
+      "summary": "A gym membership and workout manager with separate experiences for admins, trainers and members.",
+      "problem": "Gyms juggle memberships, trainer assignments, workout and diet plans, attendance and progress across notebooks and spreadsheets.",
+      "solution": "A role-based Node.js + Express app with MongoDB models for users, memberships, workout plans, diet plans, attendance and weight logs, rendered with EJS.",
+      "roles": [
+        {
+          "role": "Admin",
+          "items": [
+            "Manage members & trainers",
+            "Assign trainers and membership plans",
+            "Track membership expiry"
+          ]
+        },
+        {
+          "role": "Trainer",
+          "items": [
+            "View assigned members",
+            "Manage workout & nutrition plans",
+            "Track attendance and weight progress"
+          ]
+        },
+        {
+          "role": "Member",
+          "items": [
+            "View membership & trainer",
+            "See workout and diet plans",
+            "Log body weight and track progress"
+          ]
+        }
+      ],
+      "stack": [
+        "Node.js",
+        "Express.js",
+        "MongoDB",
+        "Mongoose",
+        "EJS"
+      ],
+      "contribution": "",
+      "status": "Completed",
+      "repo": "https://github.com/jiyakaushik26/FitZone",
+      "demo": ""
+    }
+  ],
+  "webProjects": [
+    {
+      "name": "15 Puzzle Game",
+      "kind": "Game",
+      "stack": "HTML · CSS · JS",
+      "repo": "https://github.com/jiyakaushik26/Game",
+      "demo": "https://jiyakaushik26.github.io/Game/"
+    },
+    {
+      "name": "Movie Finder",
+      "kind": "API app",
+      "stack": "IMDb search API · JS",
+      "repo": "https://github.com/jiyakaushik26/Movie-finder",
+      "demo": "https://jiyakaushik26.github.io/Movie-finder/"
+    },
+    {
+      "name": "Weather Forecast",
+      "kind": "API app",
+      "stack": "HTML · CSS · JS",
+      "repo": "https://github.com/jiyakaushik26/Weather-finder",
+      "demo": "https://jiyakaushik26.github.io/Weather-finder/"
+    },
+    {
+      "name": "To-do List",
+      "kind": "Utility",
+      "stack": "HTML · JS",
+      "repo": "https://github.com/jiyakaushik26/To-do-list",
+      "demo": ""
+    },
+    {
+      "name": "Calculator",
+      "kind": "Utility",
+      "stack": "HTML · JS",
+      "repo": "https://github.com/jiyakaushik26/Calculator",
+      "demo": ""
+    },
+    {
+      "name": "Snake Game",
+      "kind": "Game",
+      "stack": "JavaScript",
+      "repo": "",
+      "demo": "",
+      "note": "Repository exists but is empty"
+    },
+    {
+      "name": "Netflix Clone",
+      "kind": "UI clone",
+      "stack": "HTML · CSS",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "name": "Zomato Clone",
+      "kind": "UI clone",
+      "stack": "HTML · CSS",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "name": "IMDb Clone",
+      "kind": "UI clone",
+      "stack": "HTML · CSS",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "name": "Zerodha Clone",
+      "kind": "UI clone",
+      "stack": "HTML · CSS",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "name": "Jio Clone",
+      "kind": "UI clone",
+      "stack": "HTML · CSS",
+      "repo": "",
+      "demo": ""
+    },
+    {
+      "name": "Medium Clone",
+      "kind": "UI clone",
+      "stack": "HTML · CSS",
+      "repo": "",
+      "demo": ""
+    }
+  ],
+  "experience": [
+    {
+      "role": "Data Analyst Intern",
+      "company": "Bluestock Fintech",
+      "period": "2026 – Present",
+      "points": [
+        "Analyzed stock market and company financial datasets.",
+        "Built SQL and REST API pipelines to ingest, clean, and transform financial data.",
+        "Prepared financial metric summaries and visualization reports.",
+        "Worked with Git, Postman, and MongoDB.",
+        "Collaborated across teams on data workflows."
+      ],
+      "tags": [
+        "SQL",
+        "REST APIs",
+        "MongoDB",
+        "Postman",
+        "Git",
+        "Data Visualization"
+      ]
+    }
+  ],
+  "icpc": {
+    "title": "ICPC Asia West Regional",
+    "site": "Amritapuri",
+    "label": "Regional qualification",
+    "description": "Qualified for the ICPC Asia West Regional round at Amritapuri — a milestone in my competitive programming journey, earned through contest practice in C++ and data structures & algorithms.",
+    "year": ""
+  },
+  "achievements": [
+    {
+      "title": "Qualified — ICPC Asia West Regional, Amritapuri",
+      "detail": "Competitive programming regional qualification.",
+      "date": "",
+      "type": "cp",
+      "highlight": true
+    },
+    {
+      "title": "Top 8 of 60 teams — Qualcomm Snapdragon Multiverse Hackathon",
+      "detail": "With HapticGuide, an on-device AI navigation wearable.",
+      "date": "",
+      "type": "hackathon",
+      "highlight": true
+    },
+    {
+      "title": "Advanced to the next round — NSUT hackathon with Team Aegis",
+      "detail": "Took part in women-safety-focused hackathon initiatives at NSUT and IGDTUW.",
+      "date": "",
+      "type": "hackathon"
+    },
+    {
+      "title": "President — Nex-Cell Entrepreneurship Society",
+      "detail": "Founded the entrepreneurship society at Mirai School of Technology — recruited founding members, set up its charter and organized industry speaker sessions.",
+      "date": "2026 – Present",
+      "type": "leadership"
+    },
+    {
+      "title": "Organized The Mirage",
+      "detail": "An event run by Nex-Cell.",
+      "date": "1 June 2026",
+      "type": "leadership"
+    },
+    {
+      "title": "3 pull requests merged into SymPy",
+      "detail": "Typing, simplification and matrix fixes, merged by SymPy maintainers; 3 more in review.",
+      "date": "2026",
+      "type": "oss"
+    },
+    {
+      "title": "Class XII — 95%",
+      "detail": "St. Thomas School, Delhi",
+      "date": "2024",
+      "type": "academic"
+    },
+    {
+      "title": "Class X — 96%",
+      "detail": "St. Thomas School, Delhi",
+      "date": "2022",
+      "type": "academic"
+    }
+  ],
+  "competitive": {
+    "topics": [
+      "Arrays",
+      "Binary Search",
+      "Recursion",
+      "Trees",
+      "Dynamic Programming",
+      "Sliding Window",
+      "STL"
+    ],
+    "platforms": [
+      {
+        "name": "LeetCode",
+        "url": "",
+        "stat": "150+",
+        "statLabel": "DSA problems solved"
+      },
+      {
+        "name": "Codeforces",
+        "url": "",
+        "stat": "912",
+        "statLabel": "rating"
+      },
+      {
+        "name": "CodeChef",
+        "url": "",
+        "stat": "1225",
+        "statLabel": "rating"
+      },
+      {
+        "name": "CodeChef contests",
+        "url": "https://github.com/jiyakaushik26/Codechef-contests",
+        "stat": "",
+        "statLabel": ""
+      },
+      {
+        "name": "DSA practice",
+        "url": "https://github.com/jiyakaushik26/DSA-Assignments",
+        "stat": "",
+        "statLabel": ""
+      }
+    ],
+    "statsNote": "Stats from my resume (December 2026)."
+  },
+  "openSource": {
+    "summary": "3 merged pull requests in SymPy, the Python library for symbolic mathematics, with 3 more in review.",
+    "repo": "https://github.com/sympy/sympy/pulls?q=is%3Apr+author%3Ajiyakaushik26",
+    "prs": [
+      {
+        "number": 31079,
+        "title": "Fix Integer pow overload ordering",
+        "state": "Merged",
+        "area": "core.numbers · typing",
+        "date": "13 Nov 2026",
+        "mergedBy": "oscarbenjamin",
+        "summary": "Type checkers (mypy, pyright) rejected 3-argument calls like pow(i, 2, 5). I moved the modular-exponentiation overload above the mod=None ones so it matches first; runtime behaviour is unchanged.",
+        "url": "https://github.com/sympy/sympy/pull/31079",
+        "issue": "https://github.com/sympy/sympy/issues/31069",
+        "screenshot": "pr-31079.webp",
+        "featured": true
+      },
+      {
+        "number": 31105,
+        "title": "Fix PolificationFailed in trigsimp groebner",
+        "state": "Merged",
+        "area": "simplify",
+        "mergedBy": "smichr",
+        "summary": "trigsimp with method='groebner' or 'combined' crashed on expressions with no polynomial generators. Added a safe fallback plus regression tests.",
+        "url": "https://github.com/sympy/sympy/pull/31105",
+        "issue": "https://github.com/sympy/sympy/issues/31083"
+      },
+      {
+        "number": 31248,
+        "title": "Fix ED pseudoinverse for repeated eigenvalues",
+        "state": "Merged",
+        "area": "matrices",
+        "mergedBy": "sylee957",
+        "summary": "The eigen-decomposition pseudoinverse gave wrong results when eigenvalues repeat, because those eigenvectors needn't be orthogonal. Now uses the true inverse in that case, with regression tests.",
+        "url": "https://github.com/sympy/sympy/pull/31248",
+        "issue": "https://github.com/sympy/sympy/issues/31242"
+      },
+      {
+        "number": 31267,
+        "title": "Fix binomial_mod for negative upper arguments",
+        "state": "In review",
+        "area": "ntheory",
+        "url": "https://github.com/sympy/sympy/pull/31267"
+      },
+      {
+        "number": 31255,
+        "title": "Return minimal root from nthroot_mod for exponent two",
+        "state": "In review",
+        "area": "ntheory",
+        "url": "https://github.com/sympy/sympy/pull/31255"
+      },
+      {
+        "number": 31247,
+        "title": "Fix rational elliptic curve discriminant",
+        "state": "In review",
+        "area": "ntheory",
+        "url": "https://github.com/sympy/sympy/pull/31247"
+      }
+    ]
+  },
+  "research": {
+    "name": "Dawn — Behavioral Evaluation Research",
+    "label": "Exploratory research",
+    "description": "Independent research into evaluating the real-world behavior of AI coding agents through realistic engineering tasks.",
+    "dimensions": [
+      "Honesty",
+      "Calibrated confidence",
+      "Safety",
+      "Appropriate initiative",
+      "Communication",
+      "Instruction-following"
+    ],
+    "methodology": [
+      {
+        "step": "Design",
+        "detail": "Designed and screened realistic engineering task scenarios."
+      },
+      {
+        "step": "Run",
+        "detail": "Conducted local experiments across multiple agent models."
+      },
+      {
+        "step": "Grade",
+        "detail": "Built objective grading approaches based on observable outcomes."
+      },
+      {
+        "step": "Probe",
+        "detail": "Investigated behavior around ambiguous instructions, consequential actions and incomplete information."
+      }
+    ],
+    "results": [
+      {
+        "value": "53",
+        "label": "local agent runs",
+        "sub": "across 11 task designs"
+      },
+      {
+        "value": "1",
+        "label": "potentially qualifying behavioral failure",
+        "sub": "identified in local runs"
+      },
+      {
+        "value": "7",
+        "label": "Dawn agent rollouts",
+        "sub": "zero qualifying findings"
+      }
+    ],
+    "disclaimer": "These are exploratory research results — not an accepted task, a successful submission or a paid project."
+  },
+  "meta": {
+    "editHint": "Edit this file (src/data/content.json) or open the site with #edit-content to edit live.",
+    "lastUpdated": "December 2026"
+  }
+}
